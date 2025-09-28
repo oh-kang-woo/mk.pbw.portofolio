@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Diri - Muhammad Arief</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+       <nav class="navbar">
+        <a href="#home" class="logo">Portofolio</a>
+        <ul class="nav-links">
+            <li><a href="index.html">home</a></li>
+            <li><a href="table.html">about</a></li>
+        </ul>
+
+    </nav>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Tabel Data Diri -->
+    <section class="skills">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Isi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Nama</td>
+                    <td>Muhammad Arief</td>
+                </tr>
+                <tr>
+                    <td>NPM</td>
+                    <td>2408007010001</td>
+                </tr>
+                <tr>
+                    <td>Jurusan</td>
+                    <td>Manajemen Informatika</td>
+                </tr>
+             
+            </tbody>
+        </table>
+    </section>
+
+
+    <!-- Panggil particles.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+    <script>
+    particlesJS("particles-js", {
+        "particles": {
+            "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+            "color": { "value": "#ffffff" },
+            "shape": { "type": "circle", "stroke": { "width": 2, "color": "#000000" } },
+            "opacity": { "value": 0.5 },
+            "size": { "value": 2, "random": true },
+            "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.4, "width": 1 },
+            "move": { "enable": true, "speed": 2, "direction": "none", "out_mode": "out" }
+        },
+        "interactivity": {
+            "events": { "onhover": { "enable": true, "mode": "repulse" }, "onclick": { "enable": true, "mode": "push" } },
+            "modes": { "repulse": { "distance": 100 }, "push": { "particles_nb": 4 } }
+        },
+        "retina_detect": true
+    });
+    </script>
+</body>
+</html>
